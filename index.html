@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PortfolioX by AREA 21 — create a futuristic personal portfolio in minutes.">
+  <meta name="theme-color" content="#080a12">
+  <title>AREA 21 | PortfolioX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="background-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="AREA 21 home">AREA<span>21</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#generator">Generator</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/swalihm67-creator/Area-21" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">NEXT GENERATION PORTFOLIO BUILDER</p>
+        <h1>YOUR WORK.<br><span>YOUR UNIVERSE.</span></h1>
+        <p class="hero-description">Build a personal portfolio with a futuristic look. Add your details, preview changes instantly, and export a standalone HTML page — no coding required.</p>
+        <a href="#generator" class="primary-button">CREATE YOUR PORTFOLIO <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Animated PortfolioX orb illustration">
+        <div class="orb"><span>21</span></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <span class="floating-label">PORTFOLIOX / 001</span>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <p class="eyebrow">WHY PORTFOLIOX</p>
+      <h2>CREATE WITHOUT LIMITS.</h2>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-number">01</span><h3>FUTURE-READY DESIGN</h3><p>A distinctive dark interface with glowing details and animated 3D-inspired visuals.</p></article>
+        <article class="feature-card"><span class="feature-number">02</span><h3>LIVE PREVIEW</h3><p>See your name, role, biography, skills and featured project update as you type.</p></article>
+        <article class="feature-card"><span class="feature-number">03</span><h3>INSTANT EXPORT</h3><p>Download a self-contained HTML portfolio that you can open or host anywhere.</p></article>
+      </div>
+    </section>
+
+    <section id="generator" class="section">
+      <p class="eyebrow">PORTFOLIO GENERATOR</p>
+      <h2>BUILD YOUR IDENTITY.</h2>
+      <div class="builder">
+        <form id="portfolioForm" class="editor">
+          <label for="name">YOUR NAME</label>
+          <input id="name" name="name" value="Alex Morgan" maxlength="50" required>
+          <label for="role">YOUR ROLE</label>
+          <input id="role" name="role" value="Creative Developer" maxlength="70" required>
+          <label for="bio">ABOUT YOU</label>
+          <textarea id="bio" name="bio" maxlength="400">I build digital experiences that combine creativity, technology and imagination.</textarea>
+          <label for="skills">YOUR SKILLS <span>(comma separated)</span></label>
+          <input id="skills" name="skills" value="Design, JavaScript, 3D, Creativity" maxlength="300">
+          <label for="project">FEATURED PROJECT</label>
+          <input id="project" name="project" value="Digital Universe" maxlength="80">
+          <label for="email">CONTACT EMAIL</label>
+          <input id="email" name="email" type="email" value="hello@example.com" maxlength="120">
+          <button type="submit" class="primary-button full-width">UPDATE PREVIEW ↗</button>
+          <button type="button" id="downloadButton" class="secondary-button full-width">DOWNLOAD PORTFOLIO ↓</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <section class="preview" aria-label="Live portfolio preview">
+          <div class="preview-top"><span>LIVE PREVIEW</span><span class="live-indicator">● LIVE</span></div>
+          <div class="preview-content">
+            <div class="preview-orb">PX</div>
+            <p class="eyebrow">WELCOME TO MY WORLD</p>
+            <h2 id="previewName">Alex Morgan</h2>
+            <h3 id="previewRole">Creative Developer</h3>
+            <p id="previewBio"></p>
+            <div id="previewSkills" class="skill-list"></div>
+            <div class="project-box"><span>FEATURED PROJECT</span><h3 id="previewProject">Digital Universe</h3></div>
+            <a id="previewEmail" href="mailto:hello@example.com">LET'S CONNECT ↗</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="eyebrow">THE AREA 21 PROJECT</p>
+      <h2>THE FUTURE IS YOURS TO CREATE.</h2>
+      <p>PortfolioX is an open-source project from AREA 21, built to make personal portfolio creation simple, expressive and accessible.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#">AREA<span>21</span></a>
+    <p>DESIGNED FOR THE NEXT GENERATION.</p>
+    <p>© <span id="year">2026</span> AREA 21 · PORTFOLIOX</p>
+  </footer>
+</body>
+</html>
